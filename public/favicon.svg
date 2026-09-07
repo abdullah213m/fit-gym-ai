@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <defs>
+    <linearGradient id="flameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF4500" />
+      <stop offset="50%" stop-color="#FF6B35" />
+      <stop offset="100%" stop-color="#FFA500" />
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="#1C1815" />
+  <path d="M16 4C14.5 9 10 11.5 10 17C10 21.4 12.7 25 16 26C19.3 25 22 21.4 22 17C22 12.5 18 10 18 10C18 10 18 12.5 16.5 13.5C15 14.5 14 16 14 18C14 19.5 15 20.5 16 21C15 19 15.5 16 17.5 14.5C19.5 13 20 9.5 16 4Z" fill="url(#flameGrad)" />
+</svg>
